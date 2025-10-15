@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Record Attendance</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card" style="max-width: 500px; margin: 50px auto;">
+            <div class="card-header">
+                <h1 style="text-align: center;">Record Attendance</h1>
+            </div>
+
+            <div id="alert"></div>
+
+            <form id="recordForm">
+                <div class="form-group">
+                    <label for="studentNumber">Student ID</label>
+                    <input type="text" id="studentNumber" class="form-control" placeholder="Enter your Student ID" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Submit Attendance</button>
+            </form>
+
+            <div style="margin-top: 20px; padding: 15px; background: #f9fafb; border-radius: 8px; text-align: center; font-size: 14px; color: #6b7280;">
+                <p>⚠️ Only one device per student is allowed</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/record.js"></script>
+</body>
+</html>

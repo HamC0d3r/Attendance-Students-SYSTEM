@@ -1,0 +1,1180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\services\\instructorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\services\\instructorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\services\\deviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\services\\deviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\interfaces\\iattendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\interfaces\\iattendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\interfaces\\ideviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\interfaces\\ideviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudentes.core\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|solutionrelative:attendencestudentes.core\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\js\\attendance-list.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\js\\attendance-list.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\attendance-list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\attendance-list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\pending-devices.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\pending-devices.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\js\\pending-devices.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\js\\pending-devices.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\js\\config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\js\\config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\js\\record.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\js\\record.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\js\\students.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\js\\students.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\attendance.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\attendance.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\attendance.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\attendance.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\students.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\students.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendance.web\\wwwroot\\record.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02D3BC5E-A630-4464-9877-63CEBE78EC61}|Attendance.Web\\Attendance.Web.csproj|solutionrelative:attendance.web\\wwwroot\\record.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\interfaces\\iinstructorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\interfaces\\iinstructorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\repositories\\instructorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\repositories\\instructorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\repositories\\devicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\repositories\\devicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\repositories\\attendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\repositories\\attendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\filters\\authorizesessionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\filters\\authorizesessionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\interfaces\\iinstructorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\interfaces\\iinstructorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\interfaces\\idevicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\interfaces\\idevicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\interfaces\\iattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\interfaces\\iattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudentes.core\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|solutionrelative:attendencestudentes.core\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudentes.core\\entities\\devicebinding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|solutionrelative:attendencestudentes.core\\entities\\devicebinding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudentes.core\\entities\\attendancesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|solutionrelative:attendencestudentes.core\\entities\\attendancesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudentes.core\\entities\\attendancerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|solutionrelative:attendencestudentes.core\\entities\\attendancerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anon\\AppData\\Local\\Temp\\eyq25x2e..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\attendance.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\attendance.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.api\\attendencestudents.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D0C49130-A9EE-493C-9635-8CC0A1CD939F}|AttendenceStudents.API\\Attendance.API.csproj|solutionrelative:attendencestudents.api\\attendencestudents.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencesstudents.application\\attendance.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4041C2D3-60F8-4B36-8953-C93B05A60743}|AttendencesStudents.Application\\Attendance.Application.csproj|solutionrelative:attendencesstudents.application\\attendance.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudentes.core\\attendance.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6ADA1C17-E7F0-4887-B78B-B3CEA28681BD}|AttendenceStudentes.Core\\Attendance.Core.csproj|solutionrelative:attendencestudentes.core\\attendance.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\configurations\\instructorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\configurations\\instructorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\configurations\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\configurations\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\configurations\\attendancerecordconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\configurations\\attendancerecordconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\configurations\\attendancesessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\configurations\\attendancesessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|c:\\users\\anon\\desktop\\attendencestudents\\attendencestudents.infrastructure\\configurations\\devicebindingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FBC978-C0FA-4531-BB15-0D0A16ECE94D}|AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj|solutionrelative:attendencestudents.infrastructure\\configurations\\devicebindingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "AttendenceStudents.API\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wDEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:49:02.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SessionController.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\SessionController.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Controllers\\SessionController.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\SessionController.cs",
+              "RelativeToolTip": "AttendenceStudents.API\\Controllers\\SessionController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwGAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:46:43.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "AttendenceStudents.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:05.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttendanceService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\AttendanceService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Services\\AttendanceService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\AttendanceService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Services\\AttendanceService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAswE4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:36:12.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeviceService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\DeviceService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Services\\DeviceService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\DeviceService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Services\\DeviceService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:05.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InstructorService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\InstructorService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Services\\InstructorService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\InstructorService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Services\\InstructorService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:18:04.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Controllers\\InstructorController.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "AttendenceStudents.API\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:45:30.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeviceController.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\DeviceController.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Controllers\\DeviceController.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Controllers\\DeviceController.cs",
+              "RelativeToolTip": "AttendenceStudents.API\\Controllers\\DeviceController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAA7wEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:31:15.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAttendanceService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IAttendanceService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Interfaces\\IAttendanceService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IAttendanceService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Interfaces\\IAttendanceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:35:01.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IDeviceService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IDeviceService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Interfaces\\IDeviceService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IDeviceService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Interfaces\\IDeviceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "AttendenceStudentes.Core\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\Student.cs",
+              "RelativeToolTip": "AttendenceStudentes.Core\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:21:04.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\appsettings.json",
+              "RelativeToolTip": "AttendenceStudents.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T14:20:27.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "attendance-list.js",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\attendance-list.js",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\js\\attendance-list.js",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\attendance-list.js",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\js\\attendance-list.js",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAowK8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-15T06:30:21.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "pending-devices.html",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\pending-devices.html",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\pending-devices.html",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\pending-devices.html",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\pending-devices.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-15T06:31:04.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "attendance-list.html",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\attendance-list.html",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\attendance-list.html",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\attendance-list.html",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\attendance-list.html",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAE8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-15T06:29:37.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "pending-devices.js",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\pending-devices.js",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\js\\pending-devices.js",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\pending-devices.js",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\js\\pending-devices.js",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwFgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-15T06:31:45.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "dashboard.js",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\dashboard.js",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\js\\dashboard.js",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\dashboard.js",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\js\\dashboard.js",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwCwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-13T20:26:12.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "config.js",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\config.js",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\js\\config.js",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\config.js",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\js\\config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-15T06:23:52.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Attendance.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\Program.cs",
+              "RelativeToolTip": "Attendance.Web\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T21:05:02.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AttendenceStudents.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-15T11:09:52.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Program.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Program.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Program.cs",
+              "RelativeToolTip": "AttendenceStudents.API\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:54:38.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:49:58.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:49:13.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:01.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Attendance.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Attendance.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-15T11:32:47.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\css\\styles.css",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\css\\styles.css",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\css\\styles.css",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\css\\styles.css",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAgwH4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-13T20:24:42.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "record.js",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\record.js",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\js\\record.js",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\record.js",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\js\\record.js",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwDEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-13T20:28:28.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "students.js",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\students.js",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\js\\students.js",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\students.js",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\js\\students.js",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAmwHcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-15T06:28:27.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\index.html",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\index.html",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwCQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-15T08:05:25.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Attendance.Web",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\Attendance.Web.csproj",
+              "RelativeDocumentMoniker": "Attendance.Web\\Attendance.Web.csproj",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\Attendance.Web.csproj",
+              "RelativeToolTip": "Attendance.Web\\Attendance.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T20:21:39.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\login.html",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\login.html",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\login.html",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\login.html",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwCQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-15T06:25:36.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "dashboard.html",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\dashboard.html",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\dashboard.html",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\dashboard.html",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\dashboard.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-13T20:27:00.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "login.js",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\login.js",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\js\\login.js",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\js\\login.js",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\js\\login.js",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-15T06:54:34.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Attendance.API.csproj",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Attendance.API.csproj",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Attendance.API.csproj",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Attendance.API.csproj",
+              "RelativeToolTip": "AttendenceStudents.API\\Attendance.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T12:50:17.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "students.html",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\students.html",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\students.html",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\students.html",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\students.html",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAgwFgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-15T06:27:58.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "record.html",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\record.html",
+              "RelativeDocumentMoniker": "Attendance.Web\\wwwroot\\record.html",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\Attendance.Web\\wwwroot\\record.html",
+              "RelativeToolTip": "Attendance.Web\\wwwroot\\record.html",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwCMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-13T20:22:52.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\SessionRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Repositories\\SessionRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\SessionRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Repositories\\SessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IInstructorService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IInstructorService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Interfaces\\IInstructorService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IInstructorService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Interfaces\\IInstructorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:15:50.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "InstructorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\InstructorRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Repositories\\InstructorRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\InstructorRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Repositories\\InstructorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DeviceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\DeviceRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Repositories\\DeviceRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\DeviceRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Repositories\\DeviceRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:05.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AttendanceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\AttendanceRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Repositories\\AttendanceRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Repositories\\AttendanceRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Repositories\\AttendanceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:05.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AuthorizeSessionAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Filters\\AuthorizeSessionAttribute.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\Filters\\AuthorizeSessionAttribute.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\Filters\\AuthorizeSessionAttribute.cs",
+              "RelativeToolTip": "AttendenceStudents.API\\Filters\\AuthorizeSessionAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:44:07.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:05.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ISessionService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\ISessionService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Interfaces\\ISessionService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Interfaces\\ISessionService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Interfaces\\ISessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:28:45.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\SessionService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Services\\SessionService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\SessionService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Services\\SessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:29:57.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Services\\StudentService.cs",
+              "RelativeToolTip": "AttendencesStudents.Application\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:05.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Interfaces\\ISessionRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\ISessionRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Interfaces\\ISessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IInstructorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IInstructorRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Interfaces\\IInstructorRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IInstructorRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Interfaces\\IInstructorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IDeviceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IDeviceRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Interfaces\\IDeviceRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IDeviceRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Interfaces\\IDeviceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IAttendanceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IAttendanceRepository.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Interfaces\\IAttendanceRepository.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Interfaces\\IAttendanceRepository.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Interfaces\\IAttendanceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:04.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\Instructor.cs",
+              "RelativeDocumentMoniker": "AttendenceStudentes.Core\\Entities\\Instructor.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\Instructor.cs",
+              "RelativeToolTip": "AttendenceStudentes.Core\\Entities\\Instructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:23:49.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DeviceBinding.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\DeviceBinding.cs",
+              "RelativeDocumentMoniker": "AttendenceStudentes.Core\\Entities\\DeviceBinding.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\DeviceBinding.cs",
+              "RelativeToolTip": "AttendenceStudentes.Core\\Entities\\DeviceBinding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:21:37.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AttendanceSession.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\AttendanceSession.cs",
+              "RelativeDocumentMoniker": "AttendenceStudentes.Core\\Entities\\AttendanceSession.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\AttendanceSession.cs",
+              "RelativeToolTip": "AttendenceStudentes.Core\\Entities\\AttendanceSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:24:52.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AttendanceRecord.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\AttendanceRecord.cs",
+              "RelativeDocumentMoniker": "AttendenceStudentes.Core\\Entities\\AttendanceRecord.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Entities\\AttendanceRecord.cs",
+              "RelativeToolTip": "AttendenceStudentes.Core\\Entities\\AttendanceRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:25:03.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "eyq25x2e..cs",
+              "DocumentMoniker": "C:\\Users\\anon\\AppData\\Local\\Temp\\eyq25x2e..cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\eyq25x2e..cs",
+              "ToolTip": "C:\\Users\\anon\\AppData\\Local\\Temp\\eyq25x2e..cs",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\eyq25x2e..cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:13:05.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AttendenceStudents.API.http",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\AttendenceStudents.API.http",
+              "RelativeDocumentMoniker": "AttendenceStudents.API\\AttendenceStudents.API.http",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.API\\AttendenceStudents.API.http",
+              "RelativeToolTip": "AttendenceStudents.API\\AttendenceStudents.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-13T15:01:44.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "InstructorConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\InstructorConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Configurations\\InstructorConfiguration.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\InstructorConfiguration.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Configurations\\InstructorConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:31:30.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "StudentConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\StudentConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Configurations\\StudentConfiguration.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\StudentConfiguration.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Configurations\\StudentConfiguration.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:27:27.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "AttendanceRecordConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\AttendanceRecordConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Configurations\\AttendanceRecordConfiguration.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\AttendanceRecordConfiguration.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Configurations\\AttendanceRecordConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:30:58.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Attendance.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Attendance.Application.csproj",
+              "RelativeDocumentMoniker": "AttendencesStudents.Application\\Attendance.Application.csproj",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendencesStudents.Application\\Attendance.Application.csproj",
+              "RelativeToolTip": "AttendencesStudents.Application\\Attendance.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T12:16:46.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:56:24.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "AttendanceSessionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\AttendanceSessionConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Configurations\\AttendanceSessionConfiguration.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\AttendanceSessionConfiguration.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Configurations\\AttendanceSessionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:30:33.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "DeviceBindingConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\DeviceBindingConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Configurations\\DeviceBindingConfiguration.cs",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Configurations\\DeviceBindingConfiguration.cs",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Configurations\\DeviceBindingConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:27:39.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Attendance.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj",
+              "RelativeToolTip": "AttendenceStudents.Infrastructure\\Attendance.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T12:17:43.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Attendance.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Attendance.Core.csproj",
+              "RelativeDocumentMoniker": "AttendenceStudentes.Core\\Attendance.Core.csproj",
+              "ToolTip": "C:\\Users\\anon\\Desktop\\AttendenceStudents\\AttendenceStudentes.Core\\Attendance.Core.csproj",
+              "RelativeToolTip": "AttendenceStudentes.Core\\Attendance.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T12:20:31.4Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

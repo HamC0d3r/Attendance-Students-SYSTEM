@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\css\styles.css" />
+    <None Include="wwwroot\dashboard.html" />
+    <None Include="wwwroot\js\dashboard.js" />
+    <None Include="wwwroot\js\login.js" />
+    <None Include="wwwroot\js\record.js" />
+    <None Include="wwwroot\record.html" />
+  </ItemGroup>
+
+</Project>

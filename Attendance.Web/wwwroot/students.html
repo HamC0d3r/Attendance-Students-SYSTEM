@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students List - Attendance System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-menu">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="students.html" class="active">Students List</a>
+            <a href="attendance-list.html">Attendance Records</a>
+            <a href="pending-devices.html">Pending Devices</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+
+        <div class="card">
+            <div class="card-header">
+                <h1>Students List</h1>
+            </div>
+
+            <div id="alert"></div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <div class="form-group">
+                    <label for="filterStudentId">Student ID</label>
+                    <input type="text" id="filterStudentId" class="form-control" placeholder="Search...">
+                </div>
+
+                <div class="form-group">
+                    <label for="filterName">Name</label>
+                    <input type="text" id="filterName" class="form-control" placeholder="Search...">
+                </div>
+
+                <div class="form-group">
+                    <label>&nbsp;</label>
+                    <button id="resetFilters" class="btn btn-secondary" style="width: 100%;">Reset</button>
+                </div>
+            </div>
+
+            <!-- Add Student Form -->
+            <div style="margin-bottom: 25px; padding: 20px; background: #f9fafb; border-radius: 12px;">
+                <h3 style="font-size: 18px; margin-bottom: 15px; color: #374151;">Add New Student</h3>
+                <form id="addStudentForm" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; align-items: flex-end;">
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="newStudentNumber">Student ID</label>
+                        <input type="text" id="newStudentNumber" class="form-control" required>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="newFullName">Full Name</label>
+                        <input type="text" id="newFullName" class="form-control" required>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="newEmail">Email</label>
+                        <input type="email" id="newEmail" class="form-control">
+                    </div>
+                    <button type="submit" class="btn btn-success">Add</button>
+                </form>
+            </div>
+
+            <!-- Students Table -->
+            <div class="table-container">
+                <table id="studentsTable">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Full Name</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentsTableBody">
+                        <tr>
+                            <td colspan="3" style="text-align: center;">
+                                <div class="spinner"></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/students.js"></script>
+</body>
+</html>

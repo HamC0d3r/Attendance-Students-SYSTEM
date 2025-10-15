@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Attendance System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-menu">
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="students.html">Students List</a>
+            <a href="attendance-list.html">Attendance Records</a>
+            <a href="pending-devices.html">Pending Devices</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+
+        <div class="card">
+            <div class="card-header">
+                <h1>Dashboard</h1>
+            </div>
+
+            <div id="alert"></div>
+
+            <!-- Session Control -->
+            <div style="margin-bottom: 30px;">
+                <h2 style="font-size: 20px; margin-bottom: 15px; color: #374151;">Session Management</h2>
+
+                <div id="noSession" style="display: none;">
+                    <form id="startSessionForm" style="display: flex; gap: 15px; flex-wrap: wrap; align-items: flex-end;">
+                        <div class="form-group" style="margin-bottom: 0; flex: 1; min-width: 200px;">
+                            <label for="duration">Duration (minutes)</label>
+                            <input type="number" id="duration" class="form-control" value="15" min="1">
+                        </div>
+                        <button type="submit" class="btn btn-success">Start New Session</button>
+                    </form>
+                </div>
+
+                <div id="activeSession" style="display: none;">
+                    <div style="background: #f9fafb; padding: 20px; border-radius: 12px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+                            <div>
+                                <h3 style="font-size: 18px; color: #374151; margin-bottom: 5px;">Active Session</h3>
+                                <p style="color: #6b7280; margin-bottom: 10px;">
+                                    <span id="sessionInfo"></span>
+                                </p>
+                                <span class="session-status session-active">Active</span>
+                            </div>
+                            <button id="endSessionBtn" class="btn btn-danger">End Session</button>
+                        </div>
+
+                        <div id="qrCodeContainer" class="qr-display" style="margin-top: 20px;">
+                            <!-- QR Code will be displayed here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div id="statsSection" style="display: none;">
+                <h2 style="font-size: 20px; margin-bottom: 15px; color: #374151;">Current Session Statistics</h2>
+                <div class="dashboard-grid">
+                    <div class="stat-card">
+                        <h3>Present Students</h3>
+                        <div class="stat-value" id="presentCount">0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

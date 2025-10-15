@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pending Devices - Attendance System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-menu">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="students.html">Students List</a>
+            <a href="attendance-list.html">Attendance Records</a>
+            <a href="pending-devices.html" class="active">Pending Devices</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+
+        <div class="card">
+            <div class="card-header">
+                <h1>Pending Devices - Awaiting Approval</h1>
+            </div>
+
+            <div id="alert"></div>
+
+            <p style="margin-bottom: 20px; color: #6b7280;">
+                These devices need your approval before students can use them to record attendance
+            </p>
+
+            <!-- Pending Devices Table -->
+            <div class="table-container">
+                <table id="devicesTable">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Device Fingerprint</th>
+                            <th>Bound At</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="devicesTableBody">
+                        <tr>
+                            <td colspan="4" style="text-align: center;">
+                                <div class="spinner"></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/pending-devices.js"></script>
+</body>
+</html>

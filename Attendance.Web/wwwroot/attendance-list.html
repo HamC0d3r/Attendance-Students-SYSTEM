@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Records - Attendance System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-menu">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="students.html">Students List</a>
+            <a href="attendance-list.html" class="active">Attendance Records</a>
+            <a href="pending-devices.html">Pending Devices</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+
+        <div class="card">
+            <div class="card-header">
+                <h1>Attendance Records</h1>
+            </div>
+
+            <div id="alert"></div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <div class="form-group">
+                    <label for="filterStudentNumber">Student ID</label>
+                    <input type="text" id="filterStudentNumber" class="form-control" placeholder="Search...">
+                </div>
+
+                <div class="form-group">
+                    <label for="filterDateFrom">From Date</label>
+                    <input type="date" id="filterDateFrom" class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="filterDateTo">To Date</label>
+                    <input type="date" id="filterDateTo" class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label>&nbsp;</label>
+                    <button id="applyFilters" class="btn btn-primary" style="width: 100%;">Search</button>
+                </div>
+
+                <div class="form-group">
+                    <label>&nbsp;</label>
+                    <button id="resetFilters" class="btn btn-secondary" style="width: 100%;">Reset</button>
+                </div>
+            </div>
+
+            <!-- Attendance Table -->
+            <div class="table-container">
+                <table id="attendanceTable">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Recorded At</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="attendanceTableBody">
+                        <tr>
+                            <td colspan="4" style="text-align: center;">
+                                <div class="spinner"></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/attendance-list.js"></script>
+</body>
+</html>
