@@ -22,3 +22,5 @@ Thumbs.db
 
 # Publish output
 wwwroot/dist/
+
+.vs
